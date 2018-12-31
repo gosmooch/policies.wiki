@@ -2,7 +2,7 @@ Welcome to the policies wiki!
 
 **Smoocher Code of Conduct**
 
-TL;DR Basically we can narrow things down to one rule: "Don't be an asshole". That starts with removing the use of TL;DR's from our Smooch Community.
+TL;DR Basically we can narrow things down to one rule: **"DONT BE AN ASSHOLE"**. Thats starts by never using capital letters to yell at someone, especially if that something your yelling happens to be an asshole phrase like, "too long; didn't read."
 
 1. Purpose
 A primary goal of GoSmooch is to be inclusive to the largest number of contributors, with the most varied and diverse backgrounds possible. As such, we are committed to providing a friendly, safe and welcoming environment for all, regardless of gender, sexual orientation, ability, ethnicity, socioeconomic status, and religion (or lack thereof).
